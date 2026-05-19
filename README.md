@@ -69,68 +69,12 @@ graph TD
 
 ---
 
-## 📦 Installation & Setup
+## 📸 Output & Capabilities
 
-### 1. Prerequisites
-- Node.js (v18+)
-- Python (v3.9+)
-- Firebase Account
-
-### 2. Firebase Setup (Required)
-1. Go to [Firebase Console](https://console.firebase.google.com/).
-2. Create a new project.
-3. Enable **Authentication** (Email/Password).
-4. Create a **Firestore Database** (Start in Test Mode).
-5. Register a Web App in Project Settings and copy the configuration keys.
-6. Create `.env.local` inside the `frontend` folder and paste your keys:
-   ```env
-   NEXT_PUBLIC_FIREBASE_API_KEY=your_api_key
-   NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
-   NEXT_PUBLIC_FIREBASE_PROJECT_ID=your_project_id
-   NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=your_project.firebasestorage.app
-   NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-   NEXT_PUBLIC_FIREBASE_APP_ID=your_app_id
-   NEXT_PUBLIC_BACKEND_URL=http://localhost:8000
-   ```
-
-### 3. Backend Setup
-1. Open terminal and navigate to the backend directory:
-   ```bash
-   cd backend
-   ```
-2. Create and activate a virtual environment:
-   ```bash
-   python -m venv venv
-   # Windows
-   .\venv\Scripts\activate
-   # Mac/Linux
-   source venv/bin/activate
-   ```
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-   *(Note: This downloads PyTorch and Transformers models, which may take time)*
-4. Run the server:
-   ```bash
-   uvicorn main:app --reload
-   ```
-   Backend will start at `http://localhost:8000`.
-
-### 4. Frontend Setup
-1. Open a new terminal and navigate to the frontend directory:
-   ```bash
-   cd frontend
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Run the development server:
-   ```bash
-   npm run dev
-   ```
-   Frontend will start at `http://localhost:3000`.
+- **Abstractive Summarization**: Condenses a 50-page contract into a 1-page executive summary.
+- **Risk Dashboard**: Visual gauges (e.g., a "Risk Score" out of 100) indicating the overall safety of the document.
+- **Clause Highlighting**: Automatically extracts and highlights critical clauses like *Indemnification*, *Force Majeure*, and *Termination*.
+- **Entity Tables**: Clean, tabular extraction of all Parties involved, Important Dates, and Monetary Values for quick reference.
 
 ---
 
