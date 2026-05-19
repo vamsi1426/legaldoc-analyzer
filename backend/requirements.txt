@@ -1,0 +1,15 @@
+# PyTorch CPU wheels (avoid default PyPI torch unless you know the build matches your OS).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+python-docx
+# transformers 5.x requires torch>=2.4; torch 2.2.2+cpu is used for broader Windows compatibility.
+transformers>=4.38,<5
+sentence-transformers>=2.6,<3
+torch==2.2.2+cpu
+spacy
+scikit-learn
+numpy<2
