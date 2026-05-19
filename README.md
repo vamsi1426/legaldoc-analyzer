@@ -69,8 +69,18 @@ graph TD
 
 ---
 
-## 📸 Output & Capabilities
+## 📸 Screenshots & Capabilities
 
+### 1. Home / Landing Page
+![Home](assets/home.jpeg)
+
+### 2. Document Analysis
+![Analyze](assets/analyze.jpeg)
+
+### 3. Risk Assessment & Results
+![Result](assets/result.jpeg)
+
+### Platform Capabilities
 - **Abstractive Summarization**: Condenses a 50-page contract into a 1-page executive summary.
 - **Risk Dashboard**: Visual gauges (e.g., a "Risk Score" out of 100) indicating the overall safety of the document.
 - **Clause Highlighting**: Automatically extracts and highlights critical clauses like *Indemnification*, *Force Majeure*, and *Termination*.
